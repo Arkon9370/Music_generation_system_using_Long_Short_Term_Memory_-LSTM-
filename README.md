@@ -106,6 +106,3 @@ How to Use
     *   Save the new music as a MIDI file.
         
     *   Convert the MIDI to a WAV file and provide an audio player to listen to the generated music.
-        
-
-I'm ready for the next project whenever you are!
